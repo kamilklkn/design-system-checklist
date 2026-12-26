@@ -46,7 +46,7 @@ export default {
             "Her düzen, arayüzde düzen ve hiyerarşi getiren bir ızgara üzerine oturmalıdır. Mobil, tablet ve masaüstü cihazlar için ayrı ayrı sütunlar, aralıklar ve kenar boşlukları belirleyerek arayüzünüzü hızlı bir şekilde herhangi bir platforma uyumlu hale getirin.",
         },
         "df-layout-breakpoints": {
-          title: "Ayrıştırıcı Noktalar",
+          title: "Kırılma Noktaları",
           description:
             "Izgaranızın uyum sağlayacağı ekran boyutlarını ve yönelimleri önceden tanımlayın.",
         },
@@ -92,7 +92,7 @@ export default {
     "df-elevation": {
       title: "Yükseltme",
       description:
-        "Yükseltme, z ekseninde iki yüzey arasındaki göreli mesafeyi kontrol eder. Işık modunda, genellikle yüzeye uygulanan gölge değeri ile vurgulanırken, karanlık modda, arka plan rengi değeri kullanılarak iletilir.",
+        "Yükseltme, z ekseninde iki yüzey arasındaki göreli mesafeyi kontrol eder. Açık modda, genellikle yüzeye uygulanan gölge değeri ile vurgulanırken, karanlık modda, arka plan rengi değeri kullanılarak iletilir.",
       checklist: {
         "df-elevation-shadows": {
           title: "Gölge",
@@ -102,7 +102,7 @@ export default {
         "df-elevation-background": {
           title: "Arka Plan Renkleri",
           description:
-            "Her gölge değeri bir bağlantılı arka plan rengi içermelidir. Işık modunda, bu renkler genellikle gölgeyle birlikte beyaz renge çözümlenir. Karanlık modda, yüzeyin z eksen uzaklığını iletmek için gölge yerine kullanılacaklardır.",
+            "Her gölge değeri bir bağlantılı arka plan rengi içermelidir. Açık modda, bu renkler genellikle gölgeyle birlikte beyaz renge çözümlenir. Karanlık modda, yüzeyin z eksen uzaklığını iletmek için gölge yerine kullanılacaklardır.",
         },
         "df-elevation-z": {
           title: "Z-indeks",

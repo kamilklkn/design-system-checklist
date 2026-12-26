@@ -11,11 +11,12 @@ export default {
 
   previous: "Önceki",
   next: "Sonraki",
+  progress: "{current} / {total}",
   completed: "Tamamlandı",
 
-  exportTitle: "Yaymak",
+  exportTitle: "Herkese duyurun",
   exportSubtitle:
-    "Tasarım sistemleri birlikte oluşturulur. Bu nedenle, bu kontrol listesini kontrol ettiğiniz maddelerle birlikte paylaşmanıza olanak tanıdık. İlerlemenizi ekibinizle paylaşın, böylece birlikte takip edebilirsiniz.",
+    "Tasarım sistemleri birlikte oluşturulur. Bu nedenle, bu kontrol listesini işaretlediğiniz maddelerle birlikte paylaşmanıza olanak tanıdık. İlerlemenizi ekibinizle paylaşın, böylece birlikte takip edebilirsiniz.",
   exportAction: "İlerlemenizi paylaşın",
   exportComplete: "Link kopyalandı",
 

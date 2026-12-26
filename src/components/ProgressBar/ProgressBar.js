@@ -1,9 +1,18 @@
 import React from "react";
 import s from "./ProgressBar.module.css";
 
-const ProgressBar = ({ current, total, className, completedLabel }) => {
+const ProgressBar = ({
+  current,
+  total,
+  className,
+  progressLabel,
+  completedLabel,
+}) => {
   const width = (100 / total) * current;
-  const text = width === 100 ? completedLabel : current + " out of " + total;
+  const text =
+    width === 100
+      ? completedLabel
+      : progressLabel.replace("{current}", current).replace("{total}", total);
 
   return (
     <div className={className}>

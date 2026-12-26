@@ -10,6 +10,7 @@ export default {
 
   previous: "上一页",
   next: "下一页",
+  progress: "{current} / {total}",
   completed: "完成",
 
   exportTitle: "传播信息",

@@ -11,6 +11,7 @@ export default {
 
   previous: "Anterior",
   next: "Próximo",
+  progress: "{current} de {total}",
   completed: "Completado",
 
   exportTitle: "Compartilhe",

@@ -1,7 +1,7 @@
 export default {
   title: "Tasarım Dili",
   description:
-    "Herhangi bir dil gibi, tasarım dili, ürün tasarım yaklaşımınız aracılığıyla hedef kitlenizle yöntemli bir iletişim kurma şeklidir. Tutumlu müşteri deneyimlerinin temelidir.",
+    "Herhangi bir dil gibi, tasarım dili, ürün tasarım yaklaşımınız aracılığıyla hedef kitlenizle yöntemli bir iletişim kurma şeklidir. Tutarlı müşteri deneyimlerinin temelidir.",
 
   sections: {
     "dl-brand": {
@@ -62,7 +62,7 @@ export default {
             "Kullanıcı deneyimi boyunca aynı tutulması gereken standart terimler ve ifadeler oluşturarak tasarım sürecini hızlandırır ve sesinizi birleştirir.",
         },
         "dl-guidelines-i18n": {
-          title: "Ulusal Düzenlemeler",
+          title: "Uluslararasılaştırma",
           description:
             "Ürün tarafından desteklenen çeşitli dillere çevrilen içeriğin nasıl ele alınacağına ilişkin standartları tanımlar. Bu, çeviri kenar durumlarını ve içerik iki yönlülüğünü ele almayı içerir.",
         },

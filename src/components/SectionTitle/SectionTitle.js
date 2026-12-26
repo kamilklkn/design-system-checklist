@@ -7,6 +7,7 @@ const SectionTitle = ({
   title,
   total,
   completed,
+  progressLabel,
   completedLabel,
   className,
 }) => {
@@ -19,6 +20,7 @@ const SectionTitle = ({
         <ProgressBar
           current={completed}
           total={total}
+          progressLabel={progressLabel}
           completedLabel={completedLabel}
         />
       )}
