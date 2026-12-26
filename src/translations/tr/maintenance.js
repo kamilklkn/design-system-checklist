@@ -47,7 +47,7 @@ export default {
         "m-documentation-sandbox": {
           title: "Kum havuzu ürün örneği",
           description:
-            "Bileşenlerinizi üründe kendiniz test etme yönteminiz yoksa, bileşenlerinizin nasıl davrandığını ve yeni tasarım sistemi özelliklerini çıkarmadan önce vahşi doğada nasıl kullanıldığını denemek için basit bir uygulama oluşturabilirsiniz.",
+            "Bileşenlerinizi üründe kendiniz test etme yönteminiz yoksa, bileşenlerinizin nasıl davrandığını ve yeni tasarım sistemi özelliklerini çıkarmadan önce gerçek kullanımda nasıl çalıştığını denemek için basit bir uygulama oluşturabilirsiniz.",
         },
         "m-documentation-env": {
           title: "Tarayıcı / İşletim sistemi desteği",

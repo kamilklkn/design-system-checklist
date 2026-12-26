@@ -67,6 +67,7 @@ const CategoryRoute = (props) => {
               <Section
                 key={section.id}
                 section={sectionData}
+                progressLabel={t.core.progress}
                 completedLabel={t.core.completed}
               />
             );

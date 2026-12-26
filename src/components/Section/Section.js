@@ -5,7 +5,7 @@ import Resources from "../Resources";
 import { useCheckedIds } from "../../utilities/checklistsContext";
 import s from "./Section.module.css";
 
-const Section = ({ section, completedLabel }) => {
+const Section = ({ section, progressLabel, completedLabel }) => {
   const { title, id, description, checklist, resources } = section;
   const { checkedIds } = useCheckedIds();
   const total = section.checklist.length;
@@ -20,6 +20,7 @@ const Section = ({ section, completedLabel }) => {
         total={total}
         completed={completed}
         className={s.title}
+        progressLabel={progressLabel}
         completedLabel={completedLabel}
       />
 

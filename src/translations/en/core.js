@@ -11,6 +11,7 @@ export default {
 
   previous: "Previous",
   next: "Next",
+  progress: "{current} out of {total}",
   completed: "Completed",
 
   exportTitle: "Spread the word",

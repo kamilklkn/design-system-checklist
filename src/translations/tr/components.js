@@ -261,7 +261,7 @@ export default {
             "Kullanıcıların tarih seçimini daha kolay yapabilmesi için tarih numaralarının yanı sıra haftanın kısa etiketlerini sağlamak önemlidir.",
         },
         "c-calendar-i18n": {
-          title: "Ulusal Dille Uyum",
+          title: "Uluslararasılaştırma",
           description:
             "Takvimler, ürün tarafından desteklenen tüm ülke bölgeleri için yerelleştirilmelidir. Bu, tarih biçimleri ve haftanın günlerinin doğru sıralanmasını içerir.",
         },
@@ -689,351 +689,355 @@ export default {
       },
     },
     "c-radio": {
-      title: "Input radio",
+      title: "Seçenek Düğmesi (Radio)",
       description:
-        "Radio is a form element used for selecting one option from a list.",
+        "Bir listeden tek bir seçeneği seçmek için kullanılan form alanı.",
       checklist: {
         "c-radio-label": {
-          title: "Label",
+          title: "Etiket",
           description:
-            "There should be a text label linked with the radio field. Clicking the label should also trigger the checkbox selection. If the label is not rendered on the page, assistive technologies should still announce it.",
+            "Seçenek düğmesiyle bağlantılı bir metin etiketi olmalıdır. Etikete tıklamak seçeneği de seçmelidir. Etiket sayfada görüntülenmiyorsa bile yardımcı teknolojiler onu duyurmalıdır.",
         },
         "c-radio-checked": {
-          title: "Checked state",
+          title: "Seçili durum",
           description:
-            "Display when the radio gets selected and is used for the form submission.",
+            "Seçenek düğmesi seçildiğinde ve değeri form gönderiminde kullanılacağında gösterilir.",
         },
         "c-radio-error": {
-          title: "Error state",
+          title: "Hata durumu",
           description:
-            "Use an error state for form validation when the error is related to the radio field. Always use a text error along with a different field color.",
+            "Form doğrulamasında hata seçenek düğmesiyle ilgiliyse hata durumunu kullanın. Farklı bir alan renginin yanında her zaman bir hata metni de gösterin.",
         },
         "c-radio-disabled": {
-          title: "Disabled state",
+          title: "Devre dışı durum",
           description:
-            "Use a disabled state to prevent radio interactions and remove its value from the submitted form values.",
+            "Seçenek düğmesiyle etkileşimi engellemek ve değerini gönderilen form değerlerinden çıkarmak için devre dışı durumu kullanın.",
         },
         "c-radio-group": {
-          title: "Radio group",
+          title: "Seçenek düğmesi grubu",
           description:
-            "Radio buttons are always used as a group to avoid locking the selection after one of the radio buttons is checked.",
+            "Seçenek düğmeleri her zaman grup halinde kullanılır. Aksi halde düğmelerden biri seçildikten sonra seçim değiştirilemez.",
         },
         "c-radio-a11y-keyboard": {
-          title: "Keyboard support",
+          title: "Klavye desteği",
           description:
-            "Radio selection should be triggered with the keyboard. Using native elements for this should provide this kind of interaction automatically.",
+            "Seçim klavyeyle de yapılabilmelidir. Bunun için yerel (native) öğeler kullanmak bu etkileşimi otomatik olarak sağlar.",
         },
       },
     },
     "c-select": {
-      title: "Select",
+      title: "Seçim Kutusu (Select)",
       description:
-        "Select lets you choose a single value from a list of options.",
+        "Bir seçenek listesinden tek bir değer seçmeyi sağlayan form alanı.",
       checklist: {
         "c-select-label": {
-          title: "Label",
+          title: "Etiket",
           description:
-            "Text labels linked with the Select field can provide users with additional context. Clicking the label should also trigger the select dropdown.",
+            "Seçim kutusuyla bağlantılı metin etiketleri kullanıcılara ek bağlam sağlar. Etikete tıklamak seçim listesini de açmalıdır.",
         },
         "c-select-error": {
-          title: "Error state",
+          title: "Hata durumu",
           description:
-            "Use an error state for form validation when the error is related to the select only. Display an additional error icon for better accessibility.",
+            "Form doğrulamasında hata yalnızca seçim kutusuyla ilgiliyse hata durumunu kullanın. Daha iyi erişilebilirlik için ayrıca bir hata simgesi gösterin.",
         },
         "c-select-disabled": {
-          title: "Disabled state",
+          title: "Devre dışı durum",
           description:
-            "Use the disabled state to prevent Select interactions and remove its value from the submitted form values.",
+            "Seçim kutusuyla etkileşimi engellemek ve değerini gönderilen form değerlerinden çıkarmak için devre dışı durumu kullanın.",
         },
         "c-select-placeholder": {
-          title: "Placeholder",
+          title: "Yer tutucu",
           description:
-            "When no value is selected – display a placeholder value. You can use the same placeholder value to let users reset the select value back to the default.",
+            "Hiçbir değer seçilmediğinde bir yer tutucu değer gösterin. Kullanıcıların seçimi varsayılana döndürebilmesi için de aynı yer tutucuyu kullanabilirsiniz.",
         },
         "c-select-helper": {
-          title: "Helper text",
+          title: "Yardımcı metin",
           description:
-            "Provide users with additional context about the select purpose and the requirements for the selection.",
+            "Seçim kutusunun amacı ve seçimle ilgili gereksinimler hakkında kullanıcılara ek bağlam sağlayın.",
         },
         "c-select-icon": {
-          title: "Icon support",
+          title: "Simge desteği",
           description:
-            "Add an area for displaying an icon at the start of the field to communicate the purpose of the Select as a component or the selected value.",
+            "Alanın başında, bileşenin amacını veya seçili değeri anlatan bir simge için yer ayırın.",
         },
         "c-select-prefix": {
-          title: "Prefix",
+          title: "Ön ek",
           description:
-            "Add an area for custom content to make the selection more contextual for the user. For example, you can display country flags in your country code selection.",
+            "Seçimi kullanıcı için daha anlaşılır kılacak özel içeriğe yer ayırın. Örneğin ülke kodu seçiminde ülke bayraklarını gösterebilirsiniz.",
         },
         "c-select-sizes": {
-          title: "Sizes",
+          title: "Boyutlar",
           description:
-            "Depending on where select is going to be used, it can come in multiple sizes. For example, you can use the small size for dense areas of your application.",
+            "Seçim kutusu, kullanılacağı yere göre birden fazla boyutta sunulabilir. Örneğin uygulamanızın yoğun alanlarında küçük boyutu kullanabilirsiniz.",
         },
         "c-select-a11y-label": {
-          title: "Accessibility label",
+          title: "Erişilebilirlik etiketi",
           description:
-            "In case you don’t provide a visual text label for select, make sure to provide an accessibility label still describing the purpose of the component.",
+            "Seçim kutusu için görünür bir metin etiketi sunmuyorsanız, bileşenin amacını açıklayan bir erişilebilirlik etiketi ekleyin.",
         },
       },
     },
     "c-skeleton": {
-      title: "Skeleton",
+      title: "İskelet (Skeleton)",
       description:
-        "Placeholder replacing page elements while their data is loading.",
+        "Verileri yüklenirken sayfa öğelerinin yerini tutan bileşen.",
       checklist: {
         "c-skeleton-sizes": {
-          title: "Sizes",
+          title: "Boyutlar",
           description:
-            "Skeleton should be able to match components of various sizes available in your design system to avoid unnecessary layout shifts once data is loaded.",
+            "İskelet, tasarım sisteminizdeki farklı boyutlardaki bileşenlere uyum sağlamalıdır. Böylece veriler yüklendiğinde gereksiz düzen kaymaları önlenir.",
         },
         "c-skeleton-shapes": {
-          title: "Shapes",
+          title: "Şekiller",
           description:
-            "Skeleton should be able to match components of various shapes available in your design system to keep the loading state aligned with the actual components' layout.",
+            "İskelet, tasarım sisteminizdeki farklı şekillerdeki bileşenlere uyum sağlamalıdır. Böylece yükleme durumu, bileşenlerin gerçek düzeniyle örtüşür.",
         },
         "c-skeleton-composition": {
-          title: "Composition",
+          title: "Bileşim",
           description:
-            "You can compose simple skeletons into more advanced layouts. You don’t have to 1:1 map your application interface with skeletons.",
+            "Basit iskeletleri birleştirerek daha gelişmiş düzenler oluşturabilirsiniz. Uygulama arayüzünüzü iskeletlerle birebir eşleştirmeniz gerekmez.",
         },
         "c-skeleton-a11y-motion": {
-          title: "Reduced motion",
+          title: "Azaltılmış hareket",
           description:
-            "Reduce or altogether remove the animation for the reduced motion user preference.",
+            "Kullanıcı azaltılmış hareketi tercih ediyorsa animasyonu azaltın veya tamamen kaldırın.",
         },
       },
     },
     "c-switch": {
-      title: "Switch",
+      title: "Anahtar (Switch)",
       description:
-        "Toggle for immediately changing the state of a single item.",
+        "Tek bir öğenin durumunu anında değiştirmek için kullanılan bileşen.",
       checklist: {
         "c-switch-label": {
-          title: "Label",
+          title: "Etiket",
           description:
-            "There should be a text label linked with the switch. Clicking the label should also trigger the switch selection. If the label is not rendered on the page, assistive technologies should still announce it.",
+            "Anahtarla bağlantılı bir metin etiketi olmalıdır. Etikete tıklamak anahtarın durumunu da değiştirmelidir. Etiket sayfada görüntülenmiyorsa bile yardımcı teknolojiler onu duyurmalıdır.",
         },
         "c-switch-checked": {
-          title: "Checked state",
+          title: "Seçili durum",
           description:
-            "Display when the switch gets selected and activates the underlying functionality. Often, a switch is used to immediately update the data after it’s selected.",
+            "Anahtar açıldığında ve bağlı olduğu işlev etkinleştiğinde gösterilir. Anahtar çoğunlukla, seçildiği anda verileri güncellemek için kullanılır.",
         },
         "c-switch-disabled": {
-          title: "Disabled state",
-          description: "Use a disabled state to prevent switch interactions.",
+          title: "Devre dışı durum",
+          description:
+            "Anahtarla etkileşimi engellemek için devre dışı durumu kullanın.",
         },
         "c-switch-a11y-keyboard": {
-          title: "Keyboard navigation",
+          title: "Klavye gezinmesi",
           description:
-            "Switch selection should be triggered with the keyboard. Using native elements for this should provide this kind of interaction automatically.",
+            "Anahtar klavyeyle de değiştirilebilmelidir. Bunun için yerel (native) öğeler kullanmak bu etkileşimi otomatik olarak sağlar.",
         },
         "c-switch-a11y-label": {
-          title: "Accessibility label",
+          title: "Erişilebilirlik etiketi",
           description:
-            "In case you don’t provide a visual text label for Switch, make sure to provide an accessibility label still describing the purpose of the component.",
+            "Anahtar için görünür bir metin etiketi sunmuyorsanız, bileşenin amacını açıklayan bir erişilebilirlik etiketi ekleyin.",
         },
       },
     },
     "c-tabs": {
-      title: "Tabs",
-      description: "Navigation between multiple pages or content sections.",
+      title: "Sekmeler (Tabs)",
+      description:
+        "Birden fazla sayfa veya içerik bölümü arasında gezinmeyi sağlayan bileşen.",
       checklist: {
         "c-tabs-composition": {
-          title: "Content composition",
+          title: "İçerik bileşimi",
           description:
-            "Content area should be flexible enough to support various types of content, including other components.",
+            "İçerik alanı, diğer bileşenler dahil farklı içerik türlerini destekleyecek kadar esnek olmalıdır.",
         },
         "c-tabs-variants": {
-          title: "Variants",
+          title: "Çeşitler",
           description:
-            "To support different rendering contexts, tabs might support multiple variants. For example, they might be rendered as pills when used directly on the page while using an underlined variant for tabs rendered inside cards.",
+            "Sekmeler, farklı kullanım bağlamları için birden fazla çeşidi destekleyebilir. Örneğin doğrudan sayfada hap (pill) biçiminde, kartların içinde ise altı çizili olarak gösterilebilir.",
         },
         "c-tabs-selected": {
-          title: "Selected state",
+          title: "Seçili durum",
           description:
-            "Since tabs always display the content from one of their panels, one of the tab triggers should always be selected and highlighted visually.",
+            "Sekmeler her zaman panellerinden birinin içeriğini gösterdiği için, sekme tetikleyicilerinden biri her zaman seçili ve görsel olarak vurgulanmış olmalıdır.",
         },
         "c-tabs-disabled": {
-          title: "Disabled state",
+          title: "Devre dışı durum",
           description:
-            "Tab triggers can be disabled to prevent users from switching to a specific tab panel.",
+            "Kullanıcıların belirli bir sekme paneline geçmesini önlemek için sekme tetikleyicileri devre dışı bırakılabilir.",
         },
         "c-tabs-icon": {
-          title: "Icon support",
+          title: "Simge desteği",
           description:
-            "To better illustrate the meaning of each tab, you can display an icon next to the tab trigger text.",
+            "Her sekmenin anlamını daha iyi anlatmak için tetikleyici metninin yanında bir simge gösterebilirsiniz.",
         },
         "c-tabs-equal": {
-          title: "Equal width layout",
+          title: "Eşit genişlikte düzen",
           description:
-            "When used to take the entire width of the parent container, tab triggers can be stretched to take equal horizontal space.",
+            "Sekmeler, içinde bulundukları alanın tüm genişliğini kaplıyorsa tetikleyiciler yatayda eşit yer kaplayacak şekilde genişletilebilir.",
         },
         "c-tabs-a11y-keyboard": {
-          title: "Keyboard support",
+          title: "Klavye desteği",
           description:
-            "When interacting with tabs using the keyboard, they should support arrow navigation to switch between the previous and next panels. The Home and End buttons should also move the selection to the first and last panels, respectively.",
+            "Sekmeler klavyeyle kullanılırken ok tuşları önceki ve sonraki panele geçişi sağlamalıdır. Home ve End tuşları da sırasıyla ilk ve son paneli seçmelidir.",
         },
       },
     },
     "c-text-area": {
-      title: "Text area",
-      description: "Form field to enter and edit multiline text.",
+      title: "Metin Alanı (Text Area)",
+      description:
+        "Çok satırlı metin girmek ve düzenlemek için kullanılan form alanı.",
       checklist: {
         "c-text-area-label": {
-          title: "Label",
+          title: "Etiket",
           description:
-            "Text labels linked with the text area can provide users with additional context. Clicking the label should move the focus to the field.",
+            "Metin alanıyla bağlantılı metin etiketleri kullanıcılara ek bağlam sağlar. Etikete tıklamak odağı alana taşımalıdır.",
         },
         "c-text-area-error": {
-          title: "Error state",
+          title: "Hata durumu",
           description:
-            "Use an error state for form validation when the error is related only to the Text area.",
+            "Form doğrulamasında hata yalnızca metin alanıyla ilgiliyse hata durumunu kullanın.",
         },
         "c-text-area-disabled": {
-          title: "Disabled state",
+          title: "Devre dışı durum",
           description:
-            "Use a disabled state to prevent text area interactions and remove its value from the submitted form values.",
+            "Metin alanıyla etkileşimi engellemek ve değerini gönderilen form değerlerinden çıkarmak için devre dışı durumu kullanın.",
         },
         "c-text-area-placeholder": {
-          title: "Placeholder",
+          title: "Yer tutucu",
           description:
-            "When the text area value is empty – display a placeholder value. Make sure that it’s not used instead of the label.",
+            "Metin alanı boşken bir yer tutucu değer gösterin. Yer tutucunun etiketin yerine kullanılmadığından emin olun.",
         },
         "c-text-area-helper": {
-          title: "Helper text",
+          title: "Yardımcı metin",
           description:
-            "Provide users with additional context about the Text area purpose and the requirements for the expected value.",
+            "Metin alanının amacı ve beklenen değerle ilgili gereksinimler hakkında kullanıcılara ek bağlam sağlayın.",
         },
         "c-text-area-sizes": {
-          title: "Sizes",
+          title: "Boyutlar",
           description:
-            "Depending on where the text area will be used, it can come in multiple sizes. For example, you can use the large size for the forms on marketing pages.",
+            "Metin alanı, kullanılacağı yere göre birden fazla boyutta sunulabilir. Örneğin pazarlama sayfalarındaki formlarda büyük boyutu kullanabilirsiniz.",
         },
         "c-text-area-a11y-label": {
-          title: "Accessibility label",
+          title: "Erişilebilirlik etiketi",
           description:
-            "In case you don’t provide a visual text label for the text area, make sure to provide an accessibility label still describing the purpose of the component.",
+            "Metin alanı için görünür bir metin etiketi sunmuyorsanız, bileşenin amacını açıklayan bir erişilebilirlik etiketi ekleyin.",
         },
       },
     },
     "c-text-field": {
-      title: "Text field",
-      description: "Form field to enter and edit single-line text.",
+      title: "Metin Kutusu (Text Field)",
+      description:
+        "Tek satırlık metin girmek ve düzenlemek için kullanılan form alanı.",
       checklist: {
         "c-text-field-label": {
-          title: "Label",
+          title: "Etiket",
           description:
-            "Text labels linked with the text field can provide users with additional context. Clicking the label should move the focus to the field.",
+            "Metin kutusuyla bağlantılı metin etiketleri kullanıcılara ek bağlam sağlar. Etikete tıklamak odağı alana taşımalıdır.",
         },
         "c-text-field-error": {
-          title: "Error state",
+          title: "Hata durumu",
           description:
-            "Use an error state for form validation when the error is related only to the text field.",
+            "Form doğrulamasında hata yalnızca metin kutusuyla ilgiliyse hata durumunu kullanın.",
         },
         "c-text-field-disabled": {
-          title: "Disabled state",
+          title: "Devre dışı durum",
           description:
-            "Use a disabled state to prevent text field interactions and remove its value from the submitted form values.",
+            "Metin kutusuyla etkileşimi engellemek ve değerini gönderilen form değerlerinden çıkarmak için devre dışı durumu kullanın.",
         },
         "c-text-field-placeholder": {
-          title: "Placeholder",
+          title: "Yer tutucu",
           description:
-            "When the text field value is empty – display a placeholder value. Make sure that it’s not used instead of the label.",
+            "Metin kutusu boşken bir yer tutucu değer gösterin. Yer tutucunun etiketin yerine kullanılmadığından emin olun.",
         },
         "c-text-field-helper": {
-          title: "Helper text",
+          title: "Yardımcı metin",
           description:
-            "Provide users with additional context about the text field purpose and the requirements for the expected value.",
+            "Metin kutusunun amacı ve beklenen değerle ilgili gereksinimler hakkında kullanıcılara ek bağlam sağlayın.",
         },
         "c-text-field-icon": {
-          title: "Icon support",
+          title: "Simge desteği",
           description:
-            "Add an area for displaying an icon at the start of the field to communicate the purpose of the text field as a component or the field value.",
+            "Alanın başında, bileşenin amacını veya girilen değeri anlatan bir simge için yer ayırın.",
         },
         "c-text-field-affix": {
-          title: "Prefix / Suffix",
+          title: "Ön ek / Son ek",
           description:
-            "Add an area for custom content to make the selection more contextual for the user. For example, you can display payment providers in the text field for credit card numbers.",
+            "Alanı kullanıcı için daha anlaşılır kılacak özel içeriğe yer ayırın. Örneğin kredi kartı numarası girilen metin kutusunda ödeme sağlayıcılarını gösterebilirsiniz.",
         },
         "c-text-field-sizes": {
-          title: "Sizes",
+          title: "Boyutlar",
           description:
-            "Depending on where the text field will be used, it can come in multiple sizes. For example, you can use the large size for the forms on marketing pages.",
+            "Metin kutusu, kullanılacağı yere göre birden fazla boyutta sunulabilir. Örneğin pazarlama sayfalarındaki formlarda büyük boyutu kullanabilirsiniz.",
         },
         "c-text-field-a11y-label": {
-          title: "Accessibility label",
+          title: "Erişilebilirlik etiketi",
           description:
-            "In case you don’t provide a visual text label for the text field, make sure to provide an accessibility label still describing the purpose of the component.",
+            "Metin kutusu için görünür bir metin etiketi sunmuyorsanız, bileşenin amacını açıklayan bir erişilebilirlik etiketi ekleyin.",
         },
       },
     },
     "c-toast": {
-      title: "Toast",
+      title: "Anlık Bildirim (Toast)",
       description:
-        "Notification message or a piece of information displayed above the page content.",
+        "Sayfa içeriğinin üzerinde gösterilen bildirim mesajı veya bilgi.",
       checklist: {
         "c-toast-composition": {
-          title: "Content composition",
+          title: "İçerik bileşimi",
           description:
-            "Content area should be flexible enough to support various types of content, including other components.",
+            "İçerik alanı, diğer bileşenler dahil farklı içerik türlerini destekleyecek kadar esnek olmalıdır.",
         },
         "c-toast-colors": {
-          title: "Colors",
+          title: "Renkler",
           description:
-            "Depending on the role of the notification displayed in the toast, it can come in multiple colors. For example, it can be colored red for error notifications.",
+            "Anlık bildirim, gösterdiği mesajın rolüne göre birden fazla renkte sunulabilir. Örneğin hata bildirimleri kırmızı olabilir.",
         },
         "c-toast-icon": {
-          title: "Icon support",
+          title: "Simge desteği",
           description:
-            "Add an area for displaying an icon at the start of the toast to communicate the purpose of the notification.",
+            "Bildirimin başında, amacını anlatan bir simge için yer ayırın.",
         },
         "c-toast-timeout": {
-          title: "Timeout",
+          title: "Zaman aşımı",
           description:
-            "Toasts are usually dismissed after a timeout. Make sure to provide a long enough timeout to let the users read the message. If there is no timeout – provide a button to close the notification.",
+            "Anlık bildirimler genellikle belirli bir süre sonra kapanır. Bu sürenin kullanıcıların mesajı okuyabileceği kadar uzun olduğundan emin olun. Zaman aşımı yoksa bildirimi kapatacak bir düğme ekleyin.",
         },
         "c-toast-stacking": {
-          title: "Stacking",
+          title: "Yığılma",
           description:
-            "When multiple toasts have been triggered, stack them on top of each other to avoid cluttering the screen.",
+            "Birden fazla bildirim tetiklendiğinde, ekranı kalabalıklaştırmamak için bunları üst üste yığın.",
         },
         "c-toast-action": {
-          title: "Supplementary action",
+          title: "Ek eylem",
           description:
-            "Actions in the notifications should be contextual to the notification purpose. For example, if you notify the user about deleting content, an action element can help them undo this operation.",
+            "Bildirimlerdeki eylemler, bildirimin amacıyla ilgili olmalıdır. Örneğin kullanıcıya bir içeriğin silindiğini bildiriyorsanız, bir eylem öğesi bu işlemi geri almasını sağlayabilir.",
         },
         "c-toast-a11y-focus": {
-          title: "Focus management",
+          title: "Odak yönetimi",
           description:
-            "When toasts have actions, they should be focusable from the keyboard to trigger them. While the focus is inside the toast container – timeout should get disabled.",
+            "Bildirimde eylemler varsa bunlara klavyeyle odaklanılabilmeli ve eylemler klavyeyle tetiklenebilmelidir. Odak bildirimin içindeyken zaman aşımı devre dışı kalmalıdır.",
         },
         "c-toast-a11y-motion": {
-          title: "Reduced motion",
+          title: "Azaltılmış hareket",
           description:
-            "Reduce or altogether remove the animation for the reduced motion user preference.",
+            "Kullanıcı azaltılmış hareketi tercih ediyorsa animasyonu azaltın veya tamamen kaldırın.",
         },
       },
     },
     "c-tooltip": {
-      title: "Tooltip",
+      title: "İpucu (Tooltip)",
       description:
-        "Contextual text information display on element hover or focus.",
+        "Bir öğenin üzerine gelindiğinde veya öğeye odaklanıldığında gösterilen bağlamsal metin.",
       checklist: {
         "c-tooltip-positioning": {
-          title: "Positioning",
+          title: "Konumlandırma",
           description:
-            "When the tooltip default position doesn’t let it fit into the viewport – make sure to dynamically switch its position to another value.",
+            "İpucu varsayılan konumunda görünüm alanına sığmıyorsa konumunun dinamik olarak değiştiğinden emin olun.",
         },
         "c-tooltip-timeout": {
-          title: "Timeout",
+          title: "Gecikme",
           description:
-            "Wait briefly before opening the Tooltip to ensure they don’t open while the user moves their cursor around the screen.",
+            "Kullanıcı imlecini ekranda gezdirirken ipuçlarının açılmaması için ipucunu göstermeden önce kısa bir süre bekleyin.",
         },
         "c-tooltip-a11y-keyboard": {
-          title: "Keyboard support",
+          title: "Klavye desteği",
           description:
-            "Tooltips should be accessible not only on mouse hover but also on the trigger element focus. ",
+            "İpuçlarına yalnızca fareyle üzerine gelindiğinde değil, tetikleyici öğeye odaklanıldığında da erişilebilmelidir.",
         },
       },
     },
